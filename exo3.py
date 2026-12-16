@@ -15,7 +15,7 @@ class Commande:
         print(f"{self.produit.nom} : {self.quantite} : {self.calculer_total()}")
 
 
-produit = Produit("Lunette" , 35000,)
+produit = Produit("Livre" , 15000,)
 
 commande = Commande(produit, 3)
 
